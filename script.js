@@ -1,6 +1,6 @@
 // ===== این دو مقدار را تغییر بدهید =====
 const REEL_URL = "https://www.instagram.com/reel/DgVFG_eRw1H/?gwpx=NjAxZ2FuN3k0Nzh5";   // لینک ریلز
-const GC_CODE  = "alimylinks";                                // کد GoatCounter (مثلاً اگر آدرس شما mypage.goatcounter.com است: mypage)
+const GC_CODE  = "sharifimm";                                // کد GoatCounter (مثلاً اگر آدرس شما mypage.goatcounter.com است: mypage)
 // ========================================
 
 const id = new URLSearchParams(location.search).get("id") || "unknown";
